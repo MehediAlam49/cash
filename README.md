@@ -69,26 +69,11 @@ ManageCash is a Django web application for tracking personal cash inflows, expen
 
 ## Data Flow Diagram
 
-The diagram below is an inline SVG. Its vectors remain sharp at any size, while CSS animation moves the flow lines in the browser to show how requests and account-scoped data move through the application.
+The diagram is stored as a standalone SVG so GitHub, VS Code Markdown Preview, and regular browsers can render it reliably. Its vectors remain sharp at any size, and CSS animation moves the request and response flow lines in the browser.
 
-<svg viewBox="0 0 900 360" role="img" aria-labelledby="dfd-title dfd-description" style="display:block;width:100%;height:auto;max-width:900px;background:#101820;border-radius:12px;padding:20px;box-sizing:border-box">
-	<title id="dfd-title">ManageCash animated data flow diagram</title>
-	<desc id="dfd-description">A user interacts with Django templates. Requests pass through authenticated views to the SQLite database, and responses return to the dashboard and transaction pages.</desc>
-	<style>
-		.dfd-label{font:600 16px system-ui,sans-serif;fill:#f4f7f5}.dfd-detail{font:13px system-ui,sans-serif;fill:#b8c8c1}.dfd-node{fill:#1c2b35;stroke:#65d6a2;stroke-width:2}.dfd-node-accent{fill:#21352e;stroke:#f3bd5b;stroke-width:2}.dfd-flow{fill:none;stroke:#65d6a2;stroke-width:3;stroke-dasharray:10 12;animation:dfd-flow 1.8s linear infinite}.dfd-flow-reverse{fill:none;stroke:#f3bd5b;stroke-width:3;stroke-dasharray:10 12;animation:dfd-flow-reverse 1.8s linear infinite}@keyframes dfd-flow{to{stroke-dashoffset:-44}}@keyframes dfd-flow-reverse{to{stroke-dashoffset:44}}
-	</style>
-	<defs>
-		<marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#65d6a2"/></marker>
-		<marker id="arrow-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f3bd5b"/></marker>
-	</defs>
-	<rect class="dfd-node" x="30" y="135" width="170" height="90" rx="8"/><text class="dfd-label" x="115" y="173" text-anchor="middle">User</text><text class="dfd-detail" x="115" y="197" text-anchor="middle">Browser session</text>
-	<rect class="dfd-node" x="270" y="135" width="190" height="90" rx="8"/><text class="dfd-label" x="365" y="173" text-anchor="middle">Django templates</text><text class="dfd-detail" x="365" y="197" text-anchor="middle">Forms and pages</text>
-	<rect class="dfd-node-accent" x="530" y="135" width="165" height="90" rx="8"/><text class="dfd-label" x="612" y="173" text-anchor="middle">Authenticated views</text><text class="dfd-detail" x="612" y="197" text-anchor="middle">Scoped business logic</text>
-	<rect class="dfd-node" x="765" y="135" width="105" height="90" rx="8"/><text class="dfd-label" x="817" y="173" text-anchor="middle">SQLite</text><text class="dfd-detail" x="817" y="197" text-anchor="middle">Models</text>
-	<path class="dfd-flow" marker-end="url(#arrow-green)" d="M200 155 H270"/><path class="dfd-flow" marker-end="url(#arrow-green)" d="M460 155 H530"/><path class="dfd-flow" marker-end="url(#arrow-green)" d="M695 155 H765"/>
-	<path class="dfd-flow-reverse" marker-end="url(#arrow-gold)" d="M765 205 H695"/><path class="dfd-flow-reverse" marker-end="url(#arrow-gold)" d="M530 205 H460"/><path class="dfd-flow-reverse" marker-end="url(#arrow-gold)" d="M270 205 H200"/>
-	<text class="dfd-detail" x="450" y="75" text-anchor="middle">Request: login, add, edit, delete</text><text class="dfd-detail" x="450" y="315" text-anchor="middle">Response: dashboard totals, transactions, messages</text>
-</svg>
+<p align="center">
+  <img src="assets/managecash-data-flow.svg" alt="Animated ManageCash data flow diagram" width="900">
+</p>
 
 ## Getting Started
 
